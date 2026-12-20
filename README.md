@@ -6,11 +6,11 @@
 Перекладено весь текст гри: сюжет і репліки містян, хроніку династії, меню, описи технік, заклинань, предметів і ворогів, питання іспитів імперського університету та вступні титри. Додано шрифти з кирилицею.</p>
 
 <p align="center">
-  <a href="../../releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-download-dark.svg"><img src="assets/btn-download-light.svg" alt="Завантажити українізатор Romancing SaGa 2: Revenge of the Seven" height="60"></picture></a>
+  <a href="../../releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-download-dark.svg"><img src="assets/btn-download-light.svg" alt="Завантажити українізатор Romancing SaGa 2: Revenge of the Seven" height="48"></picture></a>
 </p>
 <p align="center">
-  <a href="https://donatello.to/rmkvchk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-donate-dark.svg"><img src="assets/btn-donate-light.svg" alt="Підтримати на Donatello" height="52"></picture></a>&nbsp;&nbsp;
-  <a href="mailto:fromthesecond@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-mail-dark.svg"><img src="assets/btn-mail-light.svg" alt="Написати автору" height="52"></picture></a>
+  <a href="https://donatello.to/rmkvchk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-donate-dark.svg"><img src="assets/btn-donate-light.svg" alt="Підтримати на Donatello" height="42"></picture></a>&nbsp;&nbsp;
+  <a href="mailto:fromthesecond@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-mail-dark.svg"><img src="assets/btn-mail-light.svg" alt="Написати автору" height="42"></picture></a>
 </p>
 
 <p align="center">
@@ -18,6 +18,8 @@
 </p>
 
 ## Про переклад
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" alt="Romancing SaGa 2: Revenge of the Seven українською: ШІ під контролем людини, глосарій, повнота перекладу, художній стиль, місце французької" width="100%"></picture>
 
 Переклад виконано за допомогою ШІ під контролем людини, з французької версії гри. Автор затвердив назви й терміни до перекладу, ухвалив кожне спірне рішення, переглядає правки й проходить гру українською, виправляючи все, що зачепило око.
 
@@ -36,6 +38,8 @@
 <td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/f02-dark.svg"><img src="assets/f02-light.svg" alt="Romancing SaGa 2: Revenge of the Seven українською: опис техніки в бою" width="100%"></picture></td>
 </tr></table>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/features-dark.svg"><img src="assets/features-light.svg" alt="Приклади з перекладу: варіанти для імператора й імператриці, узгоджені назви комбо, підсумок бою, шрифти з кирилицею" width="100%"></picture>
+
 **Правитель будь-якої статі.** Імперію успадковують покоління, і наступником може бути як імператор, так і імператриця. Тому в оповіді правителя названо **Імператорською Величністю** (до нього звертаються «Ваша Величносте»), а репліки, де важить стать, мають окремі варіанти: гра сама підставляє потрібний.
 
 **Хроніка династії.** Журнал подій написано як літопис у теперішньому часі, тож його зручно перечитувати як історію імперії від покоління до покоління.
@@ -44,7 +48,7 @@
 
 **Описи, що вміщаються в бою.** Понад тисячу описів технік, заклинань, предметів і ворогів переписано коротко й ясно: що робить техніка, на кого діє і скільки триває. Кожен опис техніки вміщено у два рядки вікна, а написи підсумку бою скорочено так, щоб нічого не обрізалося.
 
-**Назви комбо.** Гра складає назви спільних атак автоматично з частин назв технік учасників. Ці частини перекладено так, щоб поєднання читалися, але деякі назви навмисно звучать незвично: це особливість гри й задум розробників.
+**Назви комбо.** Гра складає назви спільних атак автоматично з частин назв технік учасників. Прикметник у назві сам бере рід і число іменника, тож поєднання граматично правильні, хоча деякі навмисно звучать незвично: це особливість гри й задум розробників.
 
 **Шрифти з кирилицею.** Для українського тексту додано вільні шрифти Cormorant Garamond, Philosopher та EB Garamond у дусі оригінального оформлення. Японський шрифт теж замінено на Noto Serif JP, щоб японська мова в грі й надалі читалася.
 
@@ -77,10 +81,12 @@
 3. У налаштуваннях гри оберіть мову **Українська** на місці французької.
 4. Для оновлення розпакуйте новий архів так само й замініть файли. Назви файлів між версіями не змінюються.
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/install-dark.svg"><img src="assets/install-light.svg" alt="Встановлення українізатора Romancing SaGa 2: Revenge of the Seven у чотири кроки" width="100%"></picture>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/explorer-dark.svg"><img src="assets/explorer-light.svg" alt="Тека Paks гри Romancing SaGa 2: Revenge of the Seven з файлами українізатора" width="100%"></picture>
 
 Чотири файли перекладу лежать поруч із файлами гри в теці `Game\Content\Paks`. Щоб повернути гру до початкового стану, достатньо їх видалити.
 
 ## Умови використання
 
-**© Усі права захищено.** Це неофіційний безкоштовний переклад; платне розповсюдження заборонено. Поширювати й змінювати переклад на інших майданчиках можна лише за згодою автора. Romancing SaGa 2: Revenge of the Seven належить Square Enix, переклад не пов’язаний з видавцем.
+**© Усі права захищено.** Це неофіційний безкоштовний переклад. Платне розповсюдження й зміни в перекладі заборонено, а поширювати його на інших майданчиках можна лише за згодою автора. Romancing SaGa 2: Revenge of the Seven належить Square Enix, переклад не пов’язаний з видавцем.
