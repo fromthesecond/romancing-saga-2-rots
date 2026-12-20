@@ -1,9 +1,10 @@
+<h1 align="center">Українізатор Romancing SaGa 2: Revenge of the Seven</h1>
+
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Romancing SaGa 2: Revenge of the Seven українською: українізатор для PC" width="100%"></picture>
 </p>
 
-<p align="center"><b>Неофіційний український переклад Romancing SaGa 2: Revenge of the Seven для PC (Steam).</b><br>
-Перекладено весь текст гри: сюжет і репліки містян, хроніку династії, меню, описи технік, заклинань, предметів і ворогів, питання іспитів імперського університету та вступні титри. Додано шрифти з кирилицею.</p>
+<p align="center">Перекладено весь текст гри: сюжет і репліки містян, хроніку династії, меню, описи технік, заклинань, предметів і ворогів, питання іспитів імперського університету та вступні титри. Додано шрифти з кирилицею.</p>
 
 <p align="center">
   <a href="../../releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-download-dark.svg"><img src="assets/btn-download-light.svg" alt="Завантажити українізатор Romancing SaGa 2: Revenge of the Seven" height="48"></picture></a>
