@@ -93,7 +93,11 @@
 
 ## Інші переклади автора
 
-[Українізатор Triangle Strategy](https://github.com/fromthesecond/triangle-strategy-ua) – безкоштовна українська локалізація тактичної RPG від Square Enix для PC (Steam).
+**[Українізатор Triangle Strategy](https://github.com/fromthesecond/triangle-strategy-ua)** для PC (Steam)  
+Художній переклад усієї гри. Кожна держава має свою говірку, написи на текстурах перемальовано, а відеобанери бою перероблено покадрово.
+
+**[Українізатор Final Fantasy VI для Super Nintendo](https://github.com/fromthesecond/final-fantasy-6-snes-ukrainian-translation)** (готується до випуску)  
+Перекладено з нуля. Підказки до вмінь просто в бою, значки стихій біля назв, виправлені помилки англійської версії. Працює на справжній консолі та сумісний з модом HD-2D.
 
 ## Умови використання
 
